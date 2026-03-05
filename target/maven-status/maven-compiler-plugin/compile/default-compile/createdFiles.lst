@@ -1,0 +1,8 @@
+com/janseva/model/ServiceModel.class
+com/janseva/controller/AdminController.class
+com/janseva/repository/ServiceRepository.class
+com/janseva/controller/HomeController.class
+com/janseva/JanSevaApplication.class
+com/janseva/model/Application.class
+com/janseva/controller/ServiceController.class
+com/janseva/repository/ApplicationRepository.class
